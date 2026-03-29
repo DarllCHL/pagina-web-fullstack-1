@@ -1,6 +1,6 @@
-package com.proyecto_fullstack_proyecto.apartado_1.servicio;
+package com.proyecto_fullstack_proyecto.apartado_1.usuario.servicio;
 
-import com.proyecto_fullstack_proyecto.apartado_1.modelo.Usuario;
+import com.proyecto_fullstack_proyecto.apartado_1.usuario.modelo.Usuario;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;

@@ -1,6 +1,6 @@
-package com.proyecto_fullstack_proyecto.apartado_1.Controller;
+package com.proyecto_fullstack_proyecto.apartado_1.usuario.controller;
 
-import com.proyecto_fullstack_proyecto.apartado_1.servicio.UsuarioServicio;
+import com.proyecto_fullstack_proyecto.apartado_1.usuario.servicio.UsuarioServicio;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RestController;

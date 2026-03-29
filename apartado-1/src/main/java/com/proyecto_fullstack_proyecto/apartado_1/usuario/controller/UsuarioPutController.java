@@ -1,7 +1,7 @@
-package com.proyecto_fullstack_proyecto.apartado_1.Controller;
+package com.proyecto_fullstack_proyecto.apartado_1.usuario.controller;
 
-import com.proyecto_fullstack_proyecto.apartado_1.modelo.Usuario;
-import com.proyecto_fullstack_proyecto.apartado_1.servicio.UsuarioServicio;
+import com.proyecto_fullstack_proyecto.apartado_1.usuario.modelo.Usuario;
+import com.proyecto_fullstack_proyecto.apartado_1.usuario.servicio.UsuarioServicio;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestParam;

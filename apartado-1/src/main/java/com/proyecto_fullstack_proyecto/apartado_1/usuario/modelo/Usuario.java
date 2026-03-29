@@ -1,4 +1,4 @@
-package com.proyecto_fullstack_proyecto.apartado_1.modelo;
+package com.proyecto_fullstack_proyecto.apartado_1.usuario.modelo;
 
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
