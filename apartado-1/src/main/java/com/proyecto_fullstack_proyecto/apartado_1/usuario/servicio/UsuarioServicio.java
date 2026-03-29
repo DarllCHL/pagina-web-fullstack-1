@@ -17,9 +17,9 @@ public class UsuarioServicio {
     
     static {
         // Datos de prueba iniciales
-        usuarios.add(new Usuario(contadorId++, "Juan Pérez", "Santiago, Chile"));
-        usuarios.add(new Usuario(contadorId++, "María García", "Valparaíso, Chile"));
-        usuarios.add(new Usuario(contadorId++, "Carlos López", "Concepción, Chile"));
+        usuarios.add(new Usuario(contadorId++, "Juan", "Pérez", "juan@email.com", "+56912345678", "Santiago, Chile"));
+        usuarios.add(new Usuario(contadorId++, "María", "García", "maria@email.com", "+56987654321", "Valparaíso, Chile"));
+        usuarios.add(new Usuario(contadorId++, "Carlos", "López", "carlos@email.com", "+56956789012", "Concepción, Chile"));
     }
     
     /**
@@ -41,8 +41,10 @@ public class UsuarioServicio {
     /**
      * Crear un nuevo usuario
      */
-    public static Usuario crear(String nombreCliente, String residencia) {
-        Usuario nuevoUsuario = new Usuario(contadorId++, nombreCliente, residencia);
+    public static Usuario crear(String nombreCliente, String apellidoCliente, 
+                                String email, String telefono, String residencia) {
+        Usuario nuevoUsuario = new Usuario(contadorId++, nombreCliente, apellidoCliente, 
+                                          email, telefono, residencia);
         usuarios.add(nuevoUsuario);
         return nuevoUsuario;
     }
@@ -50,11 +52,15 @@ public class UsuarioServicio {
     /**
      * Actualizar un usuario existente
      */
-    public static Optional<Usuario> actualizar(int id, String nombreCliente, String residencia) {
+    public static Optional<Usuario> actualizar(int id, String nombreCliente, String apellidoCliente,
+                                               String email, String telefono, String residencia) {
         Optional<Usuario> usuarioOptional = obtenerPorId(id);
         if (usuarioOptional.isPresent()) {
             Usuario usuario = usuarioOptional.get();
             usuario.setNombreCliente(nombreCliente);
+            usuario.setApellidoCliente(apellidoCliente);
+            usuario.setEmail(email);
+            usuario.setTelefono(telefono);
             usuario.setResidencia(residencia);
             return Optional.of(usuario);
         }
